@@ -1,0 +1,42 @@
+﻿# Unity generated data
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Rr]ecordings/
+
+# Build outputs
+[Bb]uild/
+[Bb]uilds/
+
+# IDE and editor state
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.tmp
+*.bak
+*.swp
+*.orig
+
+# Regeneratable Unity solution and project files
+*.sln
+*.csproj
+*.unityproj
+*.slnx
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated metadata/cache
+sysinfo.txt
+*.stackdump
